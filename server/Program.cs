@@ -8,6 +8,7 @@ namespace Lab4Server
         {
             Console.WriteLine("Добро пожаловать в моё консольное приложение!");
             Console.WriteLine("ФИО: Трфимова Мария Алексеевна");
+            Console.WriteLine("Группа: ИСП-242");
         }
     }
 }
