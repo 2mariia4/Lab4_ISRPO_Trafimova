@@ -11,10 +11,35 @@ namespace Lab4Server
             Console.WriteLine("Группа: ИСП-242");
             Console.WriteLine();
 
-            Console.WriteLine("Меню:");
-            Console.WriteLine("1 - Показать ФИО");
-            Console.WriteLine("2 - Показать группу");
-            Console.WriteLine("3 - Выход");
+            bool run = true;
+            while (run)
+            {
+                Console.WriteLine("Меню:");
+                Console.WriteLine("1 - Показать ФИО");
+                Console.WriteLine("2 - Показать группу");
+                Console.WriteLine("3 - Выход");
+                Console.Write("Ваш выбор: ");
+
+                string? input = Console.ReadLine();
+                Console.WriteLine();
+
+                switch (input)
+                {
+                    case "1":
+                        Console.WriteLine("ФИО: Трафимова Мария Алексеевна");
+                        break;
+                    case "2":
+                        Console.WriteLine("Группа: ИСП-242");
+                        break;
+                    case "3":
+                        Console.WriteLine("Пока! Пока!");
+                        break;
+                    default:
+                        Console.WriteLine("Неверный выбор!");
+                        break;
+                }
+                Console.WriteLine();
+            }
         }
     }
 }
