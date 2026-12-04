@@ -33,6 +33,7 @@ namespace Lab4Server
                         break;
                     case "3":
                         Console.WriteLine("Пока! Пока!");
+                        run = false;
                         break;
                     default:
                         Console.WriteLine("Неверный выбор!");
